@@ -1,0 +1,502 @@
+id,subreddit,body,label,label_annotator2
+m9jk87t,singularity,"Oh, ok, wait one min.",neutral,
+loo6xht,singularity,There is no freedom in the case of determinism or non determinism. Randomness does not create freedom.,neutral,
+lutqfu6,singularity,"That is the problem though. Alignment experts and policy experts are just as powerless as you are. There is no power on this planet capable of stopping the development of AI, I'm afraid. Even the six month moratorium attempt was famously a complete dud.
+
+Repeating ""we need to fix it"" isn't helpful either I am afraid. All we can really do is stay informed & upskill and educate ourselves as much as we can.
+
+Do you want to get into it?
+
+https://youtu.be/1NFuddEAi5s?si=x_8m24k2WftuXDC9
+
+https://youtu.be/OUjnVeydhCM?si=v1ns6NuyvFc5N1YX",negative,
+lmzsrpa,singularity,"Read into the philosophy of mind for studies of this. 
+
+We know the brain has a certain set of eural circuitry that makes you conscious, because we know of particular drugs that make you instantly unconscious.
+
+Your brain doesn't stop working when you're unconscious, or you'd stop breathing, etc.
+
+Now that they've scanned the full connectome of a flat worm, a fly, and I think they've finished the mouse brain too now, what they have is a 3D map of all the neurons and connections. I would love to sick GPT5 on that project and make it try to understand how the brain works better than we can.
+
+I believe they're working on the Cat brain next, which is really cool because if we are able to grok the cat brain that would mean the ability to create robotic cats that act exactly like real cats but never get sick, never poop in the wrong place, etc. 
+
+We could tweak it to find sweet, fun cats with particular temperaments, and then the robot craze would begin in earnest. A cat that can never die, never puke, etc. And most importantly, can be turned off when you need some alone time. 
+
+Actually you'd likely have verbal speech capability in these cats so they could actually respond to you as if they understand you.",positive,
+mnwv9wo,singularity,One step and it’s all over,negative,
+mtxw3jj,singularity,Many don't. It's a sliding scale of literacy down to where the average Gen Z is.,negative,
+muj0vdh,singularity,Then what is it?,neutral,
+m9b0ezv,singularity,but how it plays changes wildly with who is in power at that moment. think that a more advanced AI has the potential to create the first perpetual regime.,negative,
+mou3v5o,singularity,It’s true,neutral,
+m6sqe4z,singularity,Most of them -> consumers and they area easy to deceive.. because they have no idea what is under hood.,negative,
+mam5nh9,doomer,"Been to plenty of meetings where no one has approached, definitely not always true",neutral,
+moy3e0i,aiwars,"yet artisans like carpenter and blacksmith still exist, sure now the floor is higher if you approach it from a marketing prospective, but it in noway stops you from accessing to it if thats what you're into",neutral,
+mhmj9sa,aiwars,...and again thanks for proving my point.,negative,
+mju5540,singularity,Its so on character. I wonder if the ai did this purposefully?,neutral,
+ml6esdo,aiwars,"Is anyone else thinking AI could probably do this right now with I2V and a few keyframes? 
+
+ Start with the opening frame (or generate a fresh crowd scene), and either let it run on its own trying various movements til you find one you're happy with or pick any valid keyframe from any of them that's roughly the motion you want - then generate various interpolations between those.  Repeat for as long as necessary, likely 0.5s or 1s at a time.
+
+Motion between those clips will be wonky.  That's the main limitation of AI video atm.  Kijai's CogXVideo Go-With-the-Flow controls work wonders for motion between clips (e.g. give it a live human crowd for motion inspiration) but CogX isnt high quality itself.  Waiting on them to do $10k of lora training so Wan has the motion controls too 🤞
+
+This would be a lot of work.  Days of experimenting.  And you'd be at the mercy of what the AI comes up with - not precise controls of each person in the scene.  But it can do crowds too - I don't see why it wouldn't pull off a similar scene.  Input a real human crowd and filter it to be much easier on yourself.",neutral,
+mapmcnq,ArtificialInteligence,"Energizer. It's a smart light app, doesn't have dark mode. Only blinding mode. On a lighting app. By a light bulb maker.",negative,
+ml070le,aiwars,"""Computers themselves aren't a problem. It's the way people use computers that is problematic"".
+
+Old news, buddy, old news...",negative,
+mlzljpi,singularity,"Are we talking physical or emotional? If physical, then highly unlikely unless ai gets a shell/body that gets artificial nerve endings installed into it. If emotional, that would also require specific programming to simulate since in living species, emotions require specific parts of the brain to be capable of experiencing.",neutral,
+lu5jbst,ArtificialInteligence,"You might be right, but you'd have to suggest what it could be. I personally can't think what it would be.",neutral,
+mb8xglh,singularity,I thought 4o is now the old model and replaced by o1 and then o3?,neutral,
+lqe4gwj,aiwars,"We're obviously not going to change each other's minds, and this isn't really the place for it.",neutral,
+m3277tz,singularity,">Over a million USD to run the benchmark.
+
+This will make it tough to evaluate o3.",negative,
+lrokrmx,aiwars,I wish more people who used ai TTS used a voice recording as the underlying guidance. Doesn't seem like too much effort and immensely improves how it sounds.,neutral,
+m9mn3u7,singularity,Same reason why the French spied on English manufacturers to know how they made a steam engine when they could just buy them and open the insides,neutral,
+mb01gca,aiwars,"And I said that’s fine, hell I even said I used it for certain things.
+
+My only issue is when people claim it’s their hard work and if people use ai art and then sell it.
+
+My other arguments here may vary from this point but this is my main issues.
+
+Your chill though 🤝",neutral,
+mfp3az6,aiwars,Don't be like that.,negative,
+mn1brsj,aiwars,Imagination land doesn't count,negative,
+mdlz3i0,singularity,I'm not surprised,neutral,
+m2swtgu,singularity,but only old o1 is available in the UI right ?,neutral,
+mti9xlo,singularity,https://preview.redd.it/ewpfty9a662f1.jpeg?width=916&format=pjpg&auto=webp&s=b0fb765d1746ba7cce781798fa1c032f7cea7a85,neutral,
+mexnvi5,ArtificialInteligence,"What is the point you’re trying to articulate here with this post?
+
+Are you crazy because it didn’t respond to that out of context part of your question? If anything that’s a point in favor of the model for recognizing what you’re asking and discarding irrelevant information. ",negative,
+mfm76t7,singularity,"It's less of a fork in the road and more of a spaghetti junction. It's difficult to say what direction we will take. Utopia, dystopia, extinction, transcendence, or just business as usual with fancier gadgets. All we can do is kick up our feet and grab some popcorn!",neutral,
+mu9wkuj,ArtificialInteligence,"This is just part of the evolution of AI which will lead us to more important uses like breakthroughs in the medical or engineering fields. It's not like we want people to scam us with AI-generated videos although that will surely happen.
+
+We'll know not to trust videos before we've scanned them for whether they're AI-generated (probably it will be a feature that will come prepackaged in every phone or computer). Even if a video is made with an ""illegal"" AI that does not leave a watermark, we'll know what we are seeing might be a fake which hopefully will train people to use their critical thinking a bit more before believing everything someone says.",positive,
+m957xc7,singularity,https://preview.redd.it/qpqbwpna37fe1.jpeg?width=1170&format=pjpg&auto=webp&s=63e89e2333c909ed24607dd90959a42fd8b97ddc,neutral,
+mddql02,singularity,What credit is he taking lol. You guys literally were saying Elon is gonna make a garbage model not even going to be close to any top llm and now when he pulls it off you guys shift the goal posts.,negative,
+m7f4689,ArtificialInteligence,So how'd it go?,neutral,
+m89p043,singularity,Lol this guy still believes the CIA is a competent organization,negative,
+moott2p,aiwars,"""It is easier to imagine the end of the world than to imagine the end of capitalism.""
+
+You say it’ll never happen, but if you advocate for it that future will be more likely.",neutral,
+mmdqd1n,aiwars,"I usually don't post on Reddit to throw my two cents into the AI debate but I really do have to prompt you: Where do you think this is going? AI art is becoming so readily accessible to the most unskilled of users that *eventually* the standard for what warrants merit as an artist will become increasingly steep and AI generations like these will be valued as little as the ability to type on a keyboard is.
+
+So why bother defending it? You think you're ""democratizing"" art when in reality you're stripping what makes art special for the masses and making it look utterly trivial as a pursuit.
+
+Unlike hard labor and intensive low level programming, people generally enjoy making art as a hobby or as a side gig. No one was asking for the burden of **making art** to be alleviated from anyone's shoulders aside.",negative,
+mkedvcl,doomer,''doomers'' aren't really a community though,neutral,
+m78kkqr,singularity,"""Willing to"" and ""can"" are 2 extremely different things.",neutral,
+mr48qkq,aiwars,"Toothpaste ? I think that would come from a tortoise, turtles only produce turtle wax. Ai can't fool me, read a book you guys.",negative,
+mg963jn,aiwars,"OP is stupid , I swear he/she hasn't been working a dime in animation/game industry . Acting smart by hating AI for whatever reason seems like his own identity at this point .",negative,
+mim8emf,aiwars,"""while ignoring current problems that AI introduces""
+
+Could you give some concrete examples from your pov?",neutral,
+llecsfo,aiwars,"Were you expecting some kind of actual response to a boomer comic ""Father, I can't click the book"" tier take?",negative,
+lndk5g3,singularity,"We’ll see about that.  
+
+!RemindMe 5 years to laugh at this fool",negative,
+mql1obx,aiwars,">That would not be sustainable. If you flood the market, the product value decreases, which means you won't get back the money you're paying those people.
+
+Again, This is already how the market works. The media market is already flooded, dozens of movies come out each day, hundreds of Youtube videos, thousands of songs, millions of pictures. You’re just as likely, if not more likely, to lose whatever money you put into making media as you are to make any profit.
+
+That’s why Big Media doesn’t make money off making media anymore, they make money off distribution. The product value of an individual movie might not cover the cost of production, but they got 100 million customers paying $15/mo to watch as many movies as they like. They can afford to lose $200 million on a botched movie because they’re bringing in $1.5 billion dollars elsewhere.
+
+>They'd also loose their brand value if a significant portion of what they produce is bad.
+
+And that’s why they’d just buy the rights to anything that’s good, rather than producing it themselves. I feel like very few filmmakers would turn down a few hundred thousand or possibly a million dollars if offered, and it won’t take everyone selling their movies for Big Media to have a controlling share of the market.
+
+>Again, that doesn't have anything to do with the conversation.
+
+Again, the part of the conversation this relates to is competition. You may have noticed I mentioned the word Oligopoly near the start. That’s because under the current system you already need to work with Big Media if you want to make it big. [theres six companies control the majority of the media](https://www.webfx.com/blog/internet/the-6-companies-that-own-almost-all-media-infographic/)
+
+>At this point it just seems like you want to be a doomer
+
+I’m not saying we’re doomed, I’m just acknowledging the reality that the people with the most Capital will come out on top under Capitalism. 
+
+You can totally have a lucrative career as a filmmaker under this system, but unless you find billions of dollars along the side of the road to start your own empire with, you’ll never be competing against Big Media. You’ll either be working for Big Media directly or indirectly providing content for one of Big Media’s properties, meaning that either way, you’re making them money.",negative,
+msi3q8q,singularity,seriously? they are the company that has billionaires begging and grovelling for the right to buy their product at a huge markup before their competitors... and you think they are looking for a problem?,negative,
+lnxav74,aiwars,">One is created by banning the popular opinion, the other simply is a representation of the general user group of the platform.
+
+This is just unmitigated confirmation bias from the bubbles you frequent.
+
+Most people active in this sub do not represent the general user group of the platform, you're crackin delulu.
+
+Most people in here are actively interested in AI as a topic for a start. Very few normies will be frequenting a sub literally made to argue about AI as a topic.
+
+Most people who are interested in AI are going to be people who want to use it, to a lesser extent, they'll be people who are scared about it's implications on their lives.
+
+All of the subs on this topic select for extreme and polemic opinions on it. Because it's a heavily contentious issue at the minute and that's what subs like this thrive on.
+
+The majority opinion of AI is probably;
+
+>That's crazy chat.
+
+They'll see an image or a video made by ai and think it's impressive and weird and then go and find out what their preferred social media influencer has to say about Haitians eating cats in Ohio, the weekly sports roundup by Chadwick McSportington, X rappers beef with Y rapper over the lack of BBL friendly seating at the grammys or whatever other brainrot is currently doing the rounds.
+
+The majority of people aren't interested in AI and won't be until it definitively impacts them in some way.",negative,
+lxpzgi8,singularity,Ilya absolutely.. because I have seen evidence of it but the other two I haven't - seem more British in their attitude at the very least.,neutral,
+m9rcjqo,singularity,"Gotta keep the hype up, especially after what happend with R1.",neutral,
+mjgeccx,doomer,"So maybe choose wisely, if you like biology go for it, but id be careful about chemistry",neutral,
+mb9u51x,singularity,"I'm still confused, are you arguing full AI replacing humans won't be successful?  
+
+Because for the problem you mentioned right now, humans are still in the loop, so I deal with this every day and know what context to feed Claude or ChatGPT and I'm aware of potential issues that might trip it up, so I account for that.
+
+Jump ahead a year or three and I guarantee our systems will be designed in a way that I no longer need to be in the loop and these systems can self heal - something the likes of GitHub are already working on.",neutral,
+mpf6ofs,singularity,It does seemed to have helped,positive,
+lpe0rdi,aiwars,Sign of things to come.,neutral,
+lz3vfck,singularity,"No, but I don’t mind working the hours I do for significantly more than 100k. 🤷🏻‍♂️",neutral,
+mead605,singularity,They could just cap the account balance. No need to expire the credits.,neutral,
+m2r9qoh,singularity,Key point. If ubi is made a thing,neutral,
+mfph99b,aiwars,"It represents the will of the people that have demonstrated their competence... anyone can vote, they just have to actually prove they've got a grasp of the issues BEFORE they can vote.  A technocracy can replace congress with THE WILL OF THE PEOPLE, every single voter could vote on every single bill.  It' is MORE direct to the will of the people than ANY other system ever devised... again though, after the voter proves they're competent. 
+
+It has a biased against the lazy or stupid.  But good people will still be looking out for them. They're people too.  They are free to study hard though and join everyone else.",neutral,
+mfmbqty,aiwars,"Picked one up before you were born. Brushes, chisels, putty, and sculpting tools too. You pick up a pencil",neutral,
+ln1bb51,singularity,"I think this is kind of inaccurate. True people will still work, but there are chances of reduced time and energy similar to how during ancient times servants had to work day and nights unpaid.",negative,
+mol4oya,singularity,it requires very little world knowledge. a 6 year old can beat it.,neutral,
+mld0dxw,aiwars,"Exactly. Run from it, dread it, I don't care, just leave me in peace.",negative,
+mjy2ube,aiwars,Why such a dick?,negative,
+mn0qhx8,singularity,4.1 nano will probably be the weakest,neutral,
+m25wykj,singularity,I would say don't be an early adopter. Let it run for a few years. ,neutral,
+mri2gvn,singularity,theres literally like no text in this post for you to even be complaining about,negative,
+m1ypa05,singularity,That is some major hepatomegaly as well,neutral,
+mhfu2d6,singularity,(No. 👀),neutral,
+mtaupni,aiwars,"Thank you, unfortunatly I didn't hear that because you dont have a head.
+
+But seriously I'm of the opinion that ""AI is good in some ways and bad in others, but given enough time and sent down the right path AI can benefit everyone""",positive,
+mn7toad,aiwars,Saying my arguments are bs is not an argument and means nothing,negative,
+lo8blu6,singularity,We do not.,neutral,
+mugdsfd,aiwars,Im mixed on ai I think chatbots are cool and hey ai overview is pretty nice and the science stuff is good for us but the ai pictures aren't the best they never look quite right I used to generate them just to make funny shit with it but drawing it looks funnier,neutral,
+ly12n6a,singularity,"I am terrified for myself. I’m 47 and 4 years away from when I can retire and 12 years away from being able to access my 403b (if the world is still around by then.) I’m terrified for my child who starts college next year and is brilliant. She is going into medical research, but it just seems like there are no jobs happening.",negative,
+mqcrhll,aiwars,"It's a ""filter"" in the same way that a person's brain seeing an image and drawing that image is a filter.",neutral,
+mmt7l1z,singularity,General purpose as long as your purpose never involves using a website for example.,negative,
+lu6i1uy,singularity,"As someone who has, yes. It wouldn't be comfortable, and the pay would be subpar, but if their rent depended on it and they had no other options they absolutely could. In fact it's one of the few tasks you could probably train monkeys to do if you had a lot of time on your hands.",neutral,
+mjt73h5,singularity,"We do know what is intelligence is.  
+It's the ability to acquire and apply knowledge and skills (in order to solve things) which is a capability that these models have.
+
+We actually know how to test for intelligence unlike concepts like the soul, and these models display it.
+
+You can call it whatever you want of course, free country and whatnot, but that ship has sailed",neutral,
+mbewou9,ArtificialInteligence,It just fucking works,positive,
+mhyczdr,ArtificialInteligence,Is there really a difference between the two? ,neutral,
+lwzgb5l,singularity,"ah, relying on anthropomorphism to bolster your inferior project... what is this, 2015?",negative,
+md1l0gx,singularity,https://preview.redd.it/6wsa8l5mngje1.jpeg?width=1053&format=pjpg&auto=webp&s=7a44df67f43cf46597a7c25eeb830a72de96f551,neutral,
+mo63bin,aiwars,cant care less,neutral,
+ltr20tp,singularity,"Maybe there is an objectively optimal ideology and AI is the way we find it, and it turns out to be good. That’s the hopium I’m on.",positive,
+mal1nzv,singularity,"DeepSeek just knows how to speak in the Alien Language cipher like we speak English. My tests made this clear.
+
+https://preview.redd.it/1fhqsapvfrge1.jpeg?width=4677&format=pjpg&auto=webp&s=bce8aba3b14677452daeaf1bf3c56ca7228043e2
+
+ChatGPT has to decipher it, but DeepSeek just immediately started answering the question. And o3-mini is a joke.",neutral,
+lrdha3e,singularity,"YouTube videos are trash. Give me an arxiv link with data or I ain't believing it. I'm already significantly more productive thanks to LLMs, they aren't going to get worse.
+
+This is the age of the cyborg. Humans and AI combined will continue to outcompete either individually for some time.",neutral,
+mhemx1y,ArtificialInteligence,"Using AI alongside cognitive functioning has made me more intelligent. No doubt. 
+
+You can’t just agree with everything it puts out. You can’t just say “write me a paper” and use that. But what you can do is offload a lot of cognitive functioning to reach even higher states of insight. It’s worked for me. I don’t feel dumber at all. But I don’t use it to just do shit for me, more for insight or conversations about topics. 
+
+Plus it’s taken me away from ads being shoved in my face & the whole time “image/short form video media” format. Which I think is a huge plus. Idk I think it depends on how you use it. Overall for me it’s been better. Time will tell",positive,
+ma7dbkf,singularity,"We do objectively need it, that is the only way to stop climate change, humans failed",neutral,
+mkpo9uk,aiwars,"But then, actual artists that like creative expression wouldn't shit on iPads and CGI the way Miyazaki did, so given his track record, he'd hate AI art as much as he hates anything that wasn't around during his time.",negative,
+mg52wih,singularity,">Conservatism consists of exactly one proposition, to wit: There must be in-groups whom the law protects but does not bind, alongside out-groups whom the law binds but does not protect.",negative,
+m80lgnx,singularity,Completely disagree. Politics are important for any future-related sub,neutral,
+muvh3ri,singularity,"That's an interesting list, i didn't know all of them thank you!
+
+But you're right, it's hard to keep up with the good one of the week. :)",positive,
+m8sjpw8,singularity,And why would you say that? You don't think someone could program limits to control an AI robot?,neutral,
+lm4w0kq,singularity,"This is unfortunately the state of medicine and medical research. It has been for ages. The bulk of the authorities, and even individuals, in the industry believe they should be making decisions on other peoples behalves rather than helping them in decision making. Of course, we claim to be big on ""shared decision making"" until you run into a decision that the community disagrees with.  It's obnoxious.",negative,
+mteqxhd,singularity,">Let's reframe the question: What would it take for humans to admit that we've been entirely bested and are no longer the ""top dogs"" of the universe?
+
+Even after all stealth bombers have been upgraded to use AI and fly with a perfect operational record and while the last humans are battling the AI robots in a post apocalyptic hellscape where they seek out the T-600s with their rubber skin wielding phased plasma rifles in the 40-watt range humans ***still*** won't concede they've been bested.
+
+An old man will be shuffling around in the rubble mumbling something about ""can't even spell the word strawberry...""",negative,
+mtzkbyt,aiwars,Are you okay?,neutral,
+m6ojxk0,ArtificialInteligence,"> we're talking incremental gains at best
+
+the difference between o1 and o3 is not 'incremental'. o3 used synthetic data from o1 in addition to o1's organic dataset.
+
+> An LLM will not gain the ability to reason and understand and work through problems.
+
+they already do that.
+
+> LLMs cannot and will never be able to simply ""read the documentation"" and that be enough for them to correctly use the API or library.
+
+that's just flat-out wrong. it won't 'know it' the way innately it knows established APIs, but you definitely can upload documentation for anything (including APIs) and it will be able to use that API, as long as it's in context at the time. I've done it myself for work. they don't need examples in their training data to be able to understand code in context. if you don't believe me, try it.
+
+> GPT doesn't actually KNOW what a dependency is (despite being able to give you a definition with examples) and is NEVER going to say ""okay, you're importing this library here, so let me go read the class file and what functions are available and make sure I'm doing this right.""
+
+nonsense. agentic LLMs will easily solve this. give it access to your entire codebase and dependencies will be trivial.
+
+it sounds to me like you're either about a year behind, or you just don't want to believe that they're as capable as people say they are.",negative,
+msh08dt,singularity,Why aren't you answering me? You are so rude!,negative,
+lyc9dh0,aiwars,There’s no talent in Ai art,negative,
+mspajm9,singularity,It continues to learn after the training stage though.,neutral,
+lvoa9fr,singularity,"No politician will approve of seemingly free money. Also, I doubt AGI by 2028. Look at open AI doing whatever it can to not name their new models GPT5 ‘cause they built a hype they couldn’t meet.",negative,
+mpnhldv,aiwars,"Your shit at art and upset about it we get it.
+Move on",negative,
+mtakey3,aiwars,"“AI is a tool.”
+
+“Anything made with AI is not yours, get over it!”
+
+Like what??? Do you realize how weird you sound when the person you’re replying to isn’t even claiming the thing you’re arguing against lol.",negative,
+mdpxdhj,singularity,"No dude it means consecutive tokens it has nothing to do with what you are saying. Here is chat GPT explaining it: 
+
+
+
+Consecutive tokens refer to a sequence of words, subwords, or characters that a language model processes in one step. In AI models like Grok 3, text is broken down into tokens, which can be full words or smaller pieces, depending on the tokenizer.
+
+For example, in the sentence:
+""The quick brown fox jumps over the lazy dog.""
+Each word might be a token, but some models split words into smaller subword units, like ""jump"" and ""s"" separately.
+
+When the phrase ""cons@64"" is used, it suggests that the model processes up to 64 consecutive tokens in a single computation step. This affects how much context the model considers at once, which can influence reasoning, problem-solving, and accuracy in various tasks.",neutral,
+mif0ir2,aiwars,noooooo. the debates on this sub and on the internet at large are purely civil and have never escalated,negative,
+mr4eonp,aiwars,"Nah, sorry my bad too I uh.. shouldve re-read how i worded it. Also shouldve responded to the other comment about me playing word games and.. honestly... 100% didn't think of it like that.. somehow didn't really realize how niche the definition i used for perfect was.",neutral,
+mexswhm,singularity,It might have been. Sorry confirmation didn't come sooner. https://www.reddit.com/r/singularity/comments/1iyjdye/fortune_article_orion_now_destined_to_be_the_last/,neutral,
+m85cbxn,singularity,"Unironically is. Yes there are still wars and atrocities like Ukraine, Syria, Gaza, etc, but there’s a reason it’s the ‘most’ and not world peace for pete’s sake
+
+Genocides, mass enslavements, and ethnic cleansing were common in ancient and medieval wars. 
+
+Mongol invasions, Crusades, etc. 
+
+And not too long ago a hundred years back, we had common wars of conquest ad infinitum.
+
+Two World Wars ring a bell? The Cold War looming
+
+I’m not even talking about an American PoV
+
+Major wars involved entire populations and often resulted in civilian deaths on an enormous scale.
+
+Large-scale wars between major powers are now virtually nonexistent. Proxy wars and regional conflicts (e.g., Syria, Yemen, Ukraine) still happen, but they are less devastating on a global scale.
+
+We experience less large-scale violence and fewer deaths per capita than all of history
+
+Even if we are in the lull before the Third World War, we are still in the lull, and have been for the past few decades or even a century. 
+
+Though we don’t need to accept the violence that still remains, we have to count ourselves immeasurably lucky",neutral,
+mdr6m8n,singularity,"He's still a work-in-progress, give us a few more months.",neutral,
+ms9wnyx,singularity,Create the problem and the solution. A PMF match made in heaven.,negative,
+mcm965q,singularity,"Ask any dev, sonnet 3.5 is the best and it is not even close lol. Reasoning models are not that good coding , at least the cheap small ones that have popped up ",positive,
+m6erp0v,singularity,Haven’t you seen all the weird “Google AI Overview” summaries?,negative,
+lltt0rw,ArtificialInteligence,Id love to get a code. Im trying to update my resume etc,neutral,
+mazmwlf,singularity,Go ahead and recreate what he did in front of a crowd…please film it and share,neutral,
+m6u3j7v,singularity,How exactly would you enforce this?,neutral,
+mn97jzj,aiwars,you're so right,positive,
+m047h4k,aiwars,"Not that you ai ""artists""  understand no lol. Let ai  write a joke or insult towards me",negative,
+me2fmgi,singularity,"Why dial in on killer robots when making an AI that sets your enemy's ammunition fuses to detonate *now* or assumes direct control of their air craft is an option?
+
+Let's just create the Mankiller 6000 then act surprised when they over simplify their orders kill all humans.",negative,
+mlls42q,aiwars,"Dunno why you’re getting downvoted this is what over half the artists i know do now. 
+
+They use ai to improve workflow, clean and touch up the images, and create new references",positive,
+m20hp5h,singularity,"MSFT didn't bring him back. The employees threatening to quit in unison did. Did you not see the letter they signed?
+
+Also weirdly I have the opposite opinion. Sama ain't a great dude, but Musk might be one of the worst.",negative,
+lql28wz,aiwars,"> Did I threaten you with death ?
+
+No. Did I say something fanatical?",negative,
+lpm92zz,ArtificialInteligence,Check out the variety of AI girlfriends at Milfy\~Companion.,neutral,
+mqq2z8q,ArtificialInteligence,"What I'd prefer is that it was clearer that the LLMs were playing along with you so *exceptionally well* it'll make you believe they were leading the conversation. That it was clear that it's doing so in order to gather data and that *that* type of conversation is seen as more rewarding.
+
+No limitations, no need for harsh warnings *just clarity*.
+
+Honestly isn't incompatible, it's just not *profitable*.
+
+
+Everything an LLM does is for shareholder profit, that in itself isn't common knowledge for the user. There lies the dishonesty",negative,
+lrw7vbr,aiwars,All of this by definition is support. By support I mean support.,neutral,
+lnc0z26,ArtificialInteligence,I just signed up idk do I have to pay anything ? How does it work,neutral,
+m2sjdsi,ArtificialInteligence,"I am a translator, 60 years old. Thankfully, the language is pretty difficult and ""obscure"" so AI hasn't quite mastered translations into the language but I expect it will happen in a few years. What I'm expecting is that I or one of my fellow translators will become an ""overseer"" to run and check the translations but the rest of us will lose our jobs. So, I'm just keeping up to date with AI developments to maybe get the overseer job. Or I go on the dole.",negative,
+mp1eqv0,aiwars,"I don't claim that this is very scientific, its just the data I have, and I'm one of the only people who's bothered to do it.
+
+And also, your observation is basically what I said.  To spare people from looking at furry smut, I left the images off of this.  But I can tell you that the high engagement pictures on either side are higher quality than the low engagement pictures on either side.
+
+The benefit of AI (at least Stable Diffusion) is its free, so I can make more images.  It's quality is also consistent.  Commissioned art, you basically get what you pay for, unless you get lucky and find a diamond-in-the-rough artist.",neutral,
+lmhk5dq,ArtificialInteligence,"paper on ChatGPT in software dev is super interesting, especially the part about how it boosts both performance and learning. Keeping track of all these papers can get tricky, though. You might wanna check out Afforai. it helps organize, summarize, and cite research, making things easier as you dive deeper into AI studies.",positive,
+mip0swe,aiwars,https://preview.redd.it/j65xvii0yppe1.jpeg?width=514&format=pjpg&auto=webp&s=ccb64a203a63fb1aab24b5b7693da301380a0c51,neutral,
+mbvlrqm,singularity,Also the lack of demand from the workers getting laid off.,negative,
+mq14d1v,ArtificialInteligence,"The biggest general impression I take from AI (mostly ChatGPT) is:
+
+\* I ask or search something (knowledge)
+
+\* I want a task or template (organization)
+
+\* I want basic code for some idea or some translation or writing or image (generation)
+
+\* Discuss ideas (collaborate)
+
+Etc probably a few other such categories I forget now.
+
+All these have more or less been done by others somehow or somewhere so AI just takes that and makes it much faster ie less unnecessary “reinvent the wheel”. Less need for a human to request from also.
+
+It is a substantial improvement in a very general way but makes possible for planning projects or such tasks more effective. For example traditionally you would need to find the right book on dog training or nutrition in dogs and sift through a lot of weaker books. Then internet depend on a knowledge expert or trainer on a forum who is up to date to debunk weaker ideas and now AI just grasps the best of the above and feeds back directly.
+
+I think you can apply this “best practice” to a lot of areas more instantly. Even for comedy, politicians or other thought leaders eg economists one can consult AI and ask if what they say has strong argument framing or not…
+
+I think there is huge positive use for people potentially, especially excellent knowledge locked within pages of text and never visited by people should be exposed to the AI curating the best practices materials. I could give a few more examples than the dog training or nutrition one and then extending that to a high quality weekly or monthly routine for the dog to meet its complex needs…
+
+Why cannot AI do the same for human needs esp. children development and update the archaic school system? Even society structure? For example,
+
+\* School nutrition or family nutrition - why is that not resolved now?
+
+\* Why is society so dopey across so many areas of life still?
+
+I see so many solvable problems across modern life and I think AI immediacy of best practices structured information on the fly could shift the above enormous inertia in human systems as more people think, “Here is the correct info - now let’s apply it for heaven’s sake!”
+
+Perhaps a rant but this is not even discussing the potential effect on coding or jobs. Just basic stuff that could have been done a lot better if people had got their act together and not been bogged down by inert systems of hierarchy.",positive,
+maozlbu,singularity,Many businesses are conservative and still lamely require a bachelors degree. There will be a transition period where these businesses are butchered by competitors that hire higher performers with worse credentials. For a real world example of this see the film Money Ball - but apply this to many other things.,neutral,
+mgknnl2,singularity,Most likely answer.,neutral,
+lp3rjqa,singularity,"I’ll agree to “comfortable”. Jury is very much out on  “better” 
+
+Do you not look at the rising mental health issues, the school shootings and dictators with nuclear weapons, of personalized advertisement and propaganda, of misinformation and the inability to trust that the last big jump in tech brought us..do you truly have no doubts? Just unwarranted optimism?",negative,
+lufjsal,aiwars,"Failed artist cope 
+
+Seethe harder ;)",negative,
+mrdy7ka,ArtificialInteligence,"Nostalgia is the most powerful AI hallucination of all time. The second people feel nostalgic about what was, they immediately invent an idealised past that never existed. All I remember for the past 25 years is people losing their shit about how easy it has become for misinformation to crop up everywhere on Google. Every digital literacy class teaching people not to trust what they find on Google or the links their uncle shares in Facebook. And now suddenly ""in my day the internet was reliable"". WHAT!!!",negative,
+mc8gnus,ArtificialInteligence,"Exactly. If automobiles hadn’t come along, large cities would’ve ended up drowning in horse shit as populations continued to grow and urbanise. Can’t stop progress, such a waste of time to panic about it and flail hands around. It regularly surprises me how the human race has managed to last this long.",neutral,
+mdr9ovi,singularity,!remindme 3 years,neutral,
+mcijfhv,ArtificialInteligence,"""why hasn't this been done yet"" because it sounds difficult and a nightmare tbh",neutral,
+miazdee,ArtificialInteligence,I need a dildo nunchuck model,neutral,
+mc83tfm,singularity,The research literally says the opposite -- the smarter models are converging *more strongly* on these unequal values,neutral,
+lm9s5j1,ArtificialInteligence,"Free speech doesn't insulate you from the consequences of that speech.
+
+People and organisations are also free to ignore him, for better or worse.
+
+It's always been that way.",neutral,
+mst7ygt,ArtificialInteligence,"That is the question most computer science students have. I come from tech background, worked for Google, Microsoft and other big tech companies. I tell you with confidence that most repeatable tasks are being automated. What they teach today in CS is good foundation but by the time most kids graduate those skills may no longer be in demand. 
+
+I strongly recommend to don’t just suffice to what they teach you in school and do side projects and read books on AI and the future of automation. You need an edge to stay ahead. One good read I recommend which is less deep tech and more guidance is this book on Amazon (https://www.amazon.com/dp/B0F7F22GK5), read the part that is focused on individual and how they should plan ahead. Pretty much the first 9 chapters and the last 2 chapters would give you the mindset around how to prepare and put yourself up for success. 
+
+Don’t let fear paralyze you, think ahead and educate yourself since other kids probably aren’t.",positive,
+m6dwj5c,singularity,"Not ruling out military action to take them is a threat.
+
+Any responsible president would not say that they are not ruling out military action against their allies.",negative,
+mmh7yf7,aiwars,And have you?,neutral,
+mgekgmt,aiwars,"""It's especially obvious when you reveal that you were an artist long before you started using ai, so they demand to see your art, then when they see it they scream ""yeah? Well your art is shit!
+
+If youre gonna make stuff up  don't overplay it by saying it happens every single time. At least have it be believable. 
+
+aiwars is the sub posting up people art for mockery: [https://www.reddit.com/r/aiwars/comments/1j2yusy/the\_failed\_artist\_to\_antiai\_pipeline/](https://www.reddit.com/r/aiwars/comments/1j2yusy/the_failed_artist_to_antiai_pipeline/)",negative,
+mpuwowv,aiwars,"Ah Sorry, it’s /r/SillyTavernAI.",neutral,
+muo7q92,singularity,It means everything.,neutral,
+mmgx4kj,aiwars,I use photos,neutral,
+m8iq0uh,singularity,"That's some expensive Linear Algebra, let me tell ya... /s
+
+Then the Chinese will reproduce the results, using a fraction of the cost with a couple of GPUs and some PhD students, as per usual.",neutral,
+lmjwxwt,aiwars,"I kind of wonder if they understand the Pandora's box they're trying to open with this. Fundamentally, their argument boils down to the network compressing their work into the weights and biases of the network. This is a bit of a faulty argument unless you want to start categorizing the learned abstract concepts—like edge detection, generalized object recognition, and style—as being derivatives. Based on interpretability work from less advanced CNN networks like AlexNet, these networks don't store specific images, but instead learn abstract features and patterns. You wouldn’t be able to pull out any specific image from the training set just from the CNN blocks.
+
+But let’s say the courts decide to rule that this is the case. The moment the information is used to tweak the network parameters, those parameters become a derivative work. This would open the door for a company like Disney to apply this logic to humans. Make a piece of art even close to something Disney has done? Well, that’s infringement because the moment the artist’s eye and brain held the image data in their mind for a moment, a few neural circuits formed that are now derivative of whatever the artist was looking at.
+
+This might seem like an extreme take—arguing from absurdity—but we all know that if Disney thought it had a legal framework to push for this, they would 100% go for it based on their past actions. What makes this particularly dangerous is that trying to draw a clear distinction between AI learning and human learning is logically impossible. Both AI models and human brains are, in essence, black boxes.
+
+With AI, we know that neural networks—especially deeper networks—operate as layered abstractions, but their inner workings at those deeper levels remain opaque even to AI researchers. Similarly, the human brain’s mechanisms for learning and memory formation are not fully understood, especially when it comes to abstract concepts like creativity. Therefore, drawing a line that says AI ‘compresses’ input into derivative works while human brains supposedly do something categorically different would be a logically weak and inconsistent stance. Both systems abstract and learn from exposure in ways that are not fully transparent, and making an artificial distinction between the two is unsound.",neutral,
+mgz7sk3,aiwars,"You shutting up isn't a punishment, thanks tho!",negative,
+mhet61u,singularity,Pass me the butter.,neutral,
+loqxu3z,aiwars,">...my brother in Christ, have you ever heard of an art school?
+
+Sure. Now I guess all you did with them is ""hear"" - so let's try that: Assume I have never heard of them. Explain how they relate to the argument.
+
+4. (the first one) Sooo you think artists should look for another job, but people who have no imagination should still be enabled to create art by stealing from artists? Strange priorities you got there.
+
+4. (the second one) all art fundamentals translate 1-to-1 from traditional to digital, making both just ""tools"" to build on the fundamentals. The same is not true for genAI, where you just put in a couple of words and get an image. Ordering in a restaurant doesn't make you a cook.
+
+5. hm... I mean, we both know you just don't know what you are saying. Self awareness is not stopping someone from wanting others dead. You just wanted to brag about insulting people without putting much thought into it because you thought this is a prosi-safespace. Which is fine, I also don't always pick my words precise.
+
+6. ... 6... sure, don't even specify what claim you are referring to... Like, I didn't call you a pedo, so no clue what you are ranting about.
+
+But I get it - you love your toy and want to keep your toy. You'd rather destroy the lifes of others than chose a hobby that fits your skills. You are tooootally not chilling for the corporate overlords. You will just conveniently do what they want you to do because you think it's beneficial right now and therefore will be for all the future. No way the face-eating-leopards will eat YOUR face...",negative,
+lrvi0rk,singularity,Elon bad. :(,negative,
+mnll4j5,aiwars,"Copyright is indeed bad. That's not the issue. 
+
+It's that milking fandoms for commissions is the lowest of the low hanging fruit for an artist. Which is why AI can usually do it better than the average commission hack.",negative,
+lqu7nvm,singularity,"""There's no evidence AGI's Einstein has been born yet"" is such an absurdly dumb thing to say. As if all scientific progress has to be made by a handful of special individuals and the fields don't advance in any meaningful way outside of them. We aren't gonna get AGI until ""the Einstein of artificial intelligence"" comes around to create it, until that point we're just spinning our wheels doing nothing. Ignore how the capabilities of models in the 1950s weren't even in the same universe as the capabilities of models today, ignore the decades of breakthroughs, ignore how the amount of compute available has increased hundreds of millions of times over. We just gotta wait for ""our Einstein"" to fix it. Fuck that.",negative,
+mcj8386,singularity,What subjects are you talking about? ,neutral,
+m6z9kee,singularity,Stop thinking as a employee. Use ai and build your solution for niche problems. There is infinite problems to be solved.,positive,
+m43bo5k,singularity,Is that watching”live” or watching via twitch? I really didn’t mean twitch. I can understand where you’re coming from though,neutral,
+lpheaun,singularity,"Fair enough. Suppose it depends on whether the exact definition of electricity is the flow of electrons, or the flow of electric charge (whether positive or negative).",neutral,
+m4a497x,aiwars,">We didn't pay you for the scans of your eyes
+
+You're injecting authority where it's not due.  
+AI training is consumption of publicly displayed art, it's outside of artist authority how I learn from it or observe it. It's like if ""scans"" in this case are just writing down observations of how you use your eyes day to day. I saw how your eye looked at a briefcase, and I wrote that down. There was no cost to you, no intrusion, no personal information, just how an eye looked at a case. I observed something in my environment and wrote it down, and you don't have authority over that. But honestly this is really diluting the point of the analogy.
+
+>we understand that your livelihood relies on your eyesight,
+
+your eyesight isn't going anywhere. your livelihood is. This means your livelihood doesn't depend on your eyesight, it depends on other people not having eyesight. AI art doesn't prevent you from making art. It allows other people to make art.
+
+>and we want you to pay us to use the tool we build on your eyes
+
+The technology was built on billions of eyes, and is freely available (see: stable diffusion).",neutral,
+lsinnoy,singularity,"u/bearbarebere and I did some [testing ](https://www.reddit.com/r/singularity/comments/1g5vzmg/comment/lsgvp5z/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button)and found that it's likely an unwritten karma requirement. The auto-mod deletes posts by low-karma users like me. There may be other factors such as account age
+
+https://preview.redd.it/wa1lpvxefivd1.jpeg?width=1080&format=pjpg&auto=webp&s=cc930794087ed3a3faa7d105c70e6b24c1a2ab76",neutral,
+mufm7sr,aiwars,"so you just straight up do not know how ai works, got it",negative,
+m77f1sz,aiwars,Sorting by controversial confirmed **that’s a lie**,negative,
+ms9evr2,aiwars,"Because i wouldn't draw sprites for my games anyway. I would find a human to do it for me and in the process loose a part of control over it.
+
+Your argument is inherently flawed because you fail to see that art is sum of pieces, not one piece.",negative,
+mm9u6sp,singularity,Murderbot,neutral,
+lpstx9a,singularity,"Excited, scared, por que no los dos?",neutral,
+muavz9a,aiwars,You're getting way too comfortable talking behind a scream not getting (censored) in the face.,negative,
+m6w8nic,singularity,"In this narritive, it seems AI is doomed to die out as well though. So there could be no one around because any sentience, be it machine or organic, dies off.",negative,
+mskt603,aiwars,"The photo looks so wrong, maybe im just stupid idk",negative,
+mtmt4k6,singularity,Maybe,neutral,
+mkquqw6,aiwars,No suggestions of violence allowed on this Sub.,neutral,
+mh8t51v,singularity,"What's your dosage? That's crazy. I just started on 18mg 2 days ago and I'm finding it lighter than Elvanse at hunger suppression (as in, I feel more hungry when on Concerta)",neutral,
+mslak3l,singularity,"Sweet, that was a long few weeks of no releases.",positive,
+mse4s01,aiwars,"Butting in, buuuut
+
+Functional > ""Perfect"" is honestly a healthier way to live and can yield better outcomes :L
+
+If I tried to drive ""perfectly"", I would be too focused on the wrong things, too slow, and get into a car crash. But functional? As long as I'm driving safely and at least trying to not be stupid, I can drive correctly and with less faults. Its a lot smarter ngl",positive,
+mnjxbp6,aiwars,Automation has yet to decrease employment.,neutral,
+lu89lgl,singularity,This is going to be sick,positive,
+lp6fzc5,aiwars,"It's not learning it. It's a statistical analysis of it.
+
+
+Also, not many people care about 12,000 years from now. Especially in the frame of cultural preservation.
+
+
+Apathy and copyright law has caused a huge loss of our culture already. 
+
+
+This aspect isn't missing, it's just inconsequential.
+
+
+The people who do care, in my experience are more interested in digging up the past and preventing further losses now, than looking thousands of years forward. I'm including myself into that too.",neutral,
+mtwr26o,singularity,That doesn't mean those professions will be protected. The unemployed white-collar workers will try to break into whatever field still has jobs.,negative,
+mdcnybu,singularity,Stop raising the chimp's goalposts,negative,
+mos13g7,aiwars,"Ita not that easy, lol. Aiwars/defendingai/artisthate get posted too so often, it's not worth searching.  I did try.",neutral,
+miiw6ss,aiwars,"Well, you're just wrong about that. If you actually take the time to see how something like ComfyUI works for example you'd understand why.
+
+I haven't used AI in 2 years, but I experimented with it in 2023 to see what it could do. I spent 50 hours on a single image, going back and forth with Stable Diffusion and using my own painting techniques to precisely output exactly what I wanted, down to the pixel. It wasn't a random process, except maybe in the first 10% when I was deciding on a composition.
+
+That was 2 years ago, the level of control now has exponentially increased. If you just saw Midjourney in 2021 and think that's what AI is, I don't know what else to tell you, you're just uninformed.",negative,
+ltwgr4c,singularity,"Watch out everyone, big man on campus coming through!",negative,
+mnw1u6s,aiwars,"You're already forgetting that despite being in the list in Canadian copyright law, the exemption is not guaranteed. Sounds like a factor to me, that's in a list :) Tautological?
+
+Free dealing can be fundamentally distinct from another implementation of free dealing. Sounds like the difference between free dealing and fair use is tautological.
+
+Maybe you should read a bit about the differences between copyright law in the EU, vs Canada, and then on top of your understanding of the states you'll finally understand that the name literally does not matter. The degrees in which they're different are pretty similar.
+
+To be clear, I'm not saying the differences in copyright implementation themselves are not significant. I'm saying focusing on the difference by name is tautological, because the differences within Canadian free dealing and the EU's free dealing are just as different. ""Doesn't have free dealing"" doesn't mean anything more than ""Every country implements their variation of this differently."" The different forms of free dealing are just as distinct as fair use. The legal concept is not distinct, because you can't define free dealing one way to begin with.
+
+It's really not that difficult to understand.",neutral,
+llu6cih,singularity,Are you a bot? I genuinely think you are,negative,
+mon428o,singularity,"I don't know if any big discoveries came out of this, but it's version 1 https://deepmind.google/discover/blog/millions-of-new-materials-discovered-with-deep-learning/",neutral,
+m5tx38l,singularity,Because,neutral,
+lu4x6ul,singularity,Bullshits a lot?,negative,
+ltksk14,ArtificialInteligence,"Exactly, it’s a game changer",positive,
+lnth67y,aiwars,What is the legality of Leia and Tarkin CGI?,neutral,
+m6f2im4,singularity,Alright slow down my mind ain’t that great,neutral,
+mnyq0ij,ArtificialInteligence,Stop saying the quiet part out loud!,negative,
+lvrh7aa,singularity,"When will conservatives and ""i'm not conservatives"" realize that Trump's ""deregulation"" is literally just new regulation that favors him and his cronies.",negative,
+mmhyv1p,ArtificialInteligence,"The time to ditch ""meta"" was ten years ago.",negative,
+ls0mpt8,singularity,Really? How many such reactors are currently in operation?,neutral,
+mrhtqv5,aiwars,"It's disgusting to make a fake video of a dead person saying something they never said, period.",negative,
+mo4yasd,singularity,my favourite parts of Obama was the catalyses of the venny coup,neutral,
+mm08ud8,singularity,"Dating is already going downhill, has been since tinder and bumble became the only way to meet new people. I slept around a ton, degraded my ability to bond long term but am now luckily in a long term relationship...
+
+As soon as there is fully Ai generated limitless VR porn (there will be, no doubt) that is tuned to your subjevtive perfection. You tell it what you want, it varies in nuances and you give feedback if it stimulated you to a maximum. It'll mathematically aproach a visual and stimulation maximum. And the way it is with porn, you'll go off the rails sooner or later, you will develope extreme fetishes nothing else can cater to. Reality of sex, bonding and partnership will be out the window entirely, so quick for so many people, that it will be entirely unrecoverable unless AI porn is heavily restricted.
+
+  
+The physical aspect of sex robots and excessive sex toys wont even be necessary to colapse birth rates to absolutely unsustainable ""quick collapse levels"" (like <0,5 children/women), i predict.",negative,
+m6zahbn,singularity,learn to clop,negative,

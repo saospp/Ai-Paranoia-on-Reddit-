@@ -1,0 +1,37 @@
+{
+  "vader": {
+    "n": 200,
+    "accuracy": 0.525,
+    "accuracy_ci": [
+      0.455,
+      0.595
+    ],
+    "macro_f1": 0.48708190092929443,
+    "per_class_f1": {
+      "negative": 0.5753424657534246,
+      "neutral": 0.6035502958579881,
+      "positive": 0.2823529411764706
+    }
+  },
+  "f_relig": {
+    "n": 200,
+    "precision": 0.39,
+    "recall_reweighted": 1.0,
+    "f1": 0.5611510791366906,
+    "passes_F1_0_7": false
+  },
+  "f_fatal": {
+    "n": 200,
+    "precision": 0.49,
+    "recall_reweighted": 0.12694857945813023,
+    "f1": 0.20165312314721165,
+    "passes_F1_0_7": false
+  },
+  "f_accuse": {
+    "n": 128,
+    "precision": 0.5,
+    "recall_reweighted": 1.0,
+    "f1": 0.6666666666666666,
+    "passes_F1_0_7": false
+  }
+}
