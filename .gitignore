@@ -1,0 +1,50 @@
+# ===== Project data (large; contains Reddit comments and usernames) =====
+*.csv
+*.tsv
+*.zst
+*.ndjson
+*.jsonl
+*.parquet
+*.xlsx
+*.xls
+data/*
+!data/README.md
+cleaned_*
+combined_reddit_*
+# small result tables and the labelled validation samples ARE tracked
+!results/**/*.csv
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== OS / editor junk =====
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+tempCodeRunnerFile.py
+
+# ===== Secrets / credentials =====
+.env
+.envrc
+*.pem
+*.key
+secrets.*
+credentials.*
+.streamlit/secrets.toml
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
