@@ -63,7 +63,7 @@ Python 3.10 or newer.
 
 ```bash
 git clone https://github.com/saospp/AI-Paranoia-on-Reddit.git
-cd AI-Paranoia-on-Reddit
+cd AI-Paranoia-on-Reddit-
 python -m venv .venv
 .venv\Scripts\activate          # Windows;  macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
